@@ -24,6 +24,30 @@
           "value": "等差数列的平方范数。"
         }
       },
+      "review": {
+        "boundary_cases": "Check positive dimensions and lengths and the endpoints included by each exact source definition.",
+        "correspondence": {
+          "conclusion": "Squared norms along an equally spaced Euclidean progression are quadratic in the index with leading coefficient the squared spacing. The three-term second difference is twice that coefficient.",
+          "correspondence": "The frozen target is the closed declaration ramseySquaredNormProgression.",
+          "definitions": "Progressions are indexed by their finite length. Squared spacings and circular gaps are those in the cited section.",
+          "hypotheses": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+          "reviewer": "site-review-b2q_qFanhwxgD2gMvYZdbrCn0zQyH1QosBw2rvwL51g",
+          "scope": "Lemma 2.1, page 2",
+          "source_statement": "Lemma 2.1. Let $M\\geq 2$. If $x_{0},\\ldots,x_{M-1}$ form an arithmetic progression with consecutive points at distance $\\sqrt{U}$, then there are real numbers $\\beta$ and $\\gamma$ such that $\\|x_{k}\\|^{2}=Uk^{2}+\\beta k+\\gamma\\qquad(0\\leq k<M).$ In particular, three consecutive points $x,y,z$ with spacing $\\sqrt{R}$ satisfy $\\|x\\|^{2}-2\\|y\\|^{2}+\\|z\\|^{2}=2R.$"
+        },
+        "dependencies": "The admitted Mathlib real, finite-set and Euclidean-space definitions.",
+        "domains": "Dimensions, lengths, coefficients and range restrictions are quantified explicitly in the proposition.",
+        "evidence": {
+          "audit_sha256": "0ed20a49799350d4ad0b500ab2488c118688767d06bfbc901ceffd228eca57c3",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9341eeaf1805c19adaed9b4834867ade485714f28cb74b22d77d16c20c1f6843"
+        },
+        "nonvacuity": "The paper specifies nonempty input ranges for the displayed proposition.",
+        "preparer": "site-publication-8bd264dcdf6af696ace63b86081c7c63f74c8a39",
+        "reviewer": "site-review-b2q_qFanhwxgD2gMvYZdbrCn0zQyH1QosBw2rvwL51g",
+        "source_sha256": "79e056115474f17e7c3d3a4b56a979d611f99077f26c77a287128050d338ae01",
+        "target_digest": "357e471d2188f071732c396d2fee29f5a89c555e223dfffab8fcef0fa647764a"
+      },
       "source": {
         "authors": [
           "Hei Chun Leung",
@@ -35,7 +59,7 @@
         "revision": "8bd264dcdf6af696ace63b86081c7c63f74c8a39",
         "sha256": "79e056115474f17e7c3d3a4b56a979d611f99077f26c77a287128050d338ae01"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "357e471d2188f071732c396d2fee29f5a89c555e223dfffab8fcef0fa647764a"
     }
   }
