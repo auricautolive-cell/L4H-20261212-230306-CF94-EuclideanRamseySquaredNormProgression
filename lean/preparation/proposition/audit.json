@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The expansion works already at length two and the second difference uses indices zero, one and two. The identity extends to the zero vector.",
+      "clause": "source-claim",
+      "conclusion": "Every squared norm has the claimed quadratic expansion, and the second difference in the three-term case is twice the squared spacing.",
+      "definitions": "The k-th term is the base point plus k times the direction and the real quadratic coefficient is the squared norm of that direction.",
+      "dependencies": "The Mathlib real inner-product expansion behind norm_add_sq_real handles two vectors. Fin indexing and real arithmetic give the finite progression formula.",
+      "hypotheses": "At least two terms are required for the general formula. The common difference imposes the exact squared spacing in each conjunct.",
+      "nonvacuity": "A unit direction and zero base point in dimension one give squared norms zero, one and four and second difference two.",
+      "quantifiers": "The dimension, progression length, base point, direction and squared norm are universal. The linear and constant coefficients are existential.",
+      "scope_and_credit": "Leung and Yip give the two identities in Lemma 2.1. The target packages the standard inner-product calculation for progression use.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9341eeaf1805c19adaed9b4834867ade485714f28cb74b22d77d16c20c1f6843",
+  "repository": "lean4human/L4H-20261212-230306-CF94-EuclideanRamseySquaredNormProgression",
+  "reviewer_operation": "site-review-b2q_qFanhwxgD2gMvYZdbrCn0zQyH1QosBw2rvwL51g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 2 Lemma 2.1 expands the squared norm along an arithmetic progression. The two Lean conjuncts match the general quadratic formula and the second difference for three terms.",
+  "source_digest": "79e056115474f17e7c3d3a4b56a979d611f99077f26c77a287128050d338ae01",
+  "target_id": "proposition"
+}
