@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-230306-CF94-EuclideanRamseySquaredNormProgression",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Squared norms along an equally spaced Euclidean progression are quadratic in the index with leading coefficient the squared spacing. The three-term second difference is twice that coefficient.",
+          "title": "Squared norms along an arithmetic progression",
+          "value": "Squared norms along an arithmetic progression."
+        },
+        "zh": {
+          "statement": "欧氏等差数列的平方范数是下标的二次函数，首项系数是间距的平方。连续三项的二阶差分是该系数的两倍。",
+          "title": "等差数列的平方范数",
+          "value": "等差数列的平方范数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Hei Chun Leung",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Lemma 2.1, page 2",
+        "path": "README.md",
+        "prior_credit": "The cited paper proves this statement using the methods at the given locator.",
+        "revision": "8bd264dcdf6af696ace63b86081c7c63f74c8a39",
+        "sha256": "79e056115474f17e7c3d3a4b56a979d611f99077f26c77a287128050d338ae01"
+      },
+      "state": "preparing",
+      "target_digest": "357e471d2188f071732c396d2fee29f5a89c555e223dfffab8fcef0fa647764a"
+    }
+  }
 }
